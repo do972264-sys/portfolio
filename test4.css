@@ -1,0 +1,547 @@
+html {
+    scroll-behavior: smooth;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* 모든 요소의 크리를 계산하는 방식을 border-box로 통일 */
+* {
+    box-sizing: border-box;
+}
+
+
+/* 페이지 기본 설정 */
+body{
+    margin : 0;
+    background-color: black;
+    color: white;
+    font-family: "pretendard", sans-serif;
+}
+
+
+/* header */
+.header {
+    width: 100%;
+    min-width: 960px;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    z-index: 100;
+}
+
+.header_inner {
+    width: 100%;
+    margin: 0 auto;
+    padding: 24px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header_right {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+}
+
+/*메뉴 목록*/
+.menu {
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    align-items: center;
+    gap: 48px;
+
+    list-style: none;
+}
+
+/* 메뉴 링크*/
+.menu a {
+    color: #ffffff;
+    text-decoration: none;
+
+    font-family: "Anton", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 1px;
+
+    transition: color 0.3s ease;
+}
+
+.menu a:hover {
+    color: #baff00;
+}
+
+/*문의하기 링크*/
+.btn_contact {
+    padding: 16px 36px;
+
+    border: 2px solid #ffffff;
+    border-radius: 999px;
+
+    color: #ffffff;
+    text-decoration: none;
+
+    font-size: 16px;
+    font-weight: 700px;
+
+    transition:
+    background-color 0.3s ease, color 0.3s ease;
+   
+}
+
+.btn_contact:hover {
+    background-color: #ffffff;
+    color: black;
+}
+
+
+/*hero*/
+.hero {
+    width: 100%;
+    margin: 0 auto;
+    padding: 120px 0 120px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero img {
+    width: 50%;
+    max-width: 700px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* 기업 소개 영역 */
+.intro {
+    width: 100%;
+    padding: 40px 24px 100px;
+    box-sizing: border-box;
+    text-align: center;
+    color: #fff;
+}
+
+/* 기업 소개 문구 */
+.intro-text {
+    font-size: 16px;
+    line-height: 1.8;
+    font-weight: 400;
+}
+
+.intro-text p {
+    margin: 0;
+}
+
+.intro-text strong {
+    font-weight: 700;
+}
+
+/* 숫자 영역 */
+.intro-stats {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 600px;
+    margin: 60px auto 0;
+}
+
+/* 개별 숫자 그룹 */
+.stat {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+/* SINCE, PROJECT */
+.stat-label {
+    font-family: "anton", sans-serif;
+    font-size: 16px;
+    color: #888;
+}
+
+/* 2001, 1000+ */
+.stat-number {
+    font-size: 52px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+/* 가운데 구분선 */
+.stat-line {
+    width: 1px;
+    height: 80px;
+    background-color: #444;
+}
+
+
+.placeholder-section {
+    min-height: 70vh;
+    padding: 160px 20px;
+    text-align: center;
+}
+
+.placeholder-section p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 18px;
+}
+
+
+
+
+
+
+/* --------------------------------
+   Projects
+-------------------------------- */
+
+#project {
+    padding: 180px 40px;
+    box-sizing: border-box;
+}
+
+/* 프로젝트 헤딩 */
+.project_heading {
+    margin-bottom: 64px;
+    text-align: center;
+}
+
+.project_heading h2 {
+    margin: 0;
+    font-family: "Anton", sans-serif;
+    font-size: 72px;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.project_heading p {
+    margin-top: 20px;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 18px;
+}
+
+
+/* 프로젝트 목록 */
+.project_list {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+
+/* 프로젝트 카드 */
+.project_card {
+    min-height: 360px;
+    display: flex;
+    overflow: hidden;
+    background-color: #1b1b1b;
+    border-radius: 12px;
+}
+
+
+/* 프로젝트 설명 */
+.project_content {
+    width: 50%;
+    min-width: 0;
+    padding: 64px 56px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.project_content h3 {
+    margin: 0 0 24px;
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.project_content p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 16px;
+    line-height: 1.7;
+    word-break: keep-all;
+}
+
+
+/* 프로젝트 서브타이틀 */
+.project_subtitle {
+    margin-top: 32px;
+    margin-bottom: 12px;
+    display: flex;
+
+}
+
+.project_subtitle h4 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* 첫 번째 카드 서브타이틀 */
+.project_card:nth-child(1) .project_subtitle h4 {
+    color: #C16CFF;
+}
+
+/* 두 번째 카드 서브타이틀 */
+.project_card:nth-child(2) .project_subtitle h4 {
+    color: #6C8CFF;
+}
+
+/* 세 번째 카드 서브타이틀 */
+.project_card:nth-child(3) .project_subtitle h4 {
+    color: #45D6A8;
+}
+
+
+/* 기술 태그 */
+.project_tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project_tags span {
+    padding: 7px 14px;
+    background-color: #3a3a3a;
+    border-radius: 999px;
+    color: #ffffff;
+    font-size: 12px;
+}
+
+
+/* 프로젝트 이미지 */
+.project_img {
+    width: 50%;
+    min-width: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.project_img img {
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+/*--------------------
+contact
+--------------------*/
+
+.contact {
+    position: relative;
+
+    min-width: 720;
+    padding: 180px 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.contact h2 {
+    margin: 0;
+
+    font-family: "Anton", sans-serif;
+    font-size: 64px;
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+.contact p {
+ margin: 32px 0 0;
+
+  color: rgba(255, 255, 255, 0.7);
+
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+
+.portfolio_btn {
+  margin-top: 48px;
+
+  padding: 18px 36px;
+
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+
+  color: #ffffff;
+
+  font-family: "Anton", sans-serif;
+  font-size: 18px;
+  text-decoration: none;
+
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+
+.portfolio_btn:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+
+/* 장식용 스티커 */
+
+.contact_sticker {
+  position: absolute;
+  /* 피그마의 Ignore auto layout 또는 Absolute position과 유사함 */
+
+  width: 110px;
+  height: auto;
+}
+
+
+.contact_sticker_blue {
+  left: 18%;
+  bottom: 100px;
+}
+
+
+.contact_sticker_red {
+  right: 18%;
+  top: 100px;
+}
+
+
+
+
+
+/* --------------------------------
+   Footer
+-------------------------------- */
+ 
+
+.footer {
+  padding: 56px 40px 24px;
+
+  background-color: #baff00;
+  color: #000000;
+}
+
+
+.footer_info h2 {
+  margin: 0 0 20px;
+
+  font-size: 20px;
+}
+
+
+.footer_info p { 
+  margin: 6px 0;  
+
+  font-size: 13px;
+}
+
+
+.footer_line {
+  width: 100%;
+  height: 1px;
+
+  margin: 48px 0 32px;
+
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+
+.footer_bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.footer_bottom p {
+  margin: 0;
+
+  font-size: 12px;
+}
+
+
+.footer_tags {
+  display: flex;
+  gap: 8px;
+}
+
+
+.footer_tags span {
+  padding: 8px 14px;
+
+  background-color: #000000;
+
+  border-radius: 999px;
+
+  color: #ffffff;
+
+  font-size: 11px;
+}
+
+
+.footer_logo {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  margin-top: 24px;
+}
+
+.cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 38px;
+    height: 38px;
+
+    background-color: #ffffff;
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    transform: translate(-50%, -50%);
+
+    mix-blend-mode: difference;
+
+    z-index: 9999;
+
+    transition: width 0.3s ease height 0.3s ease;
+}
+
+
+.cursor.cursor_active {
+    width: 70px;
+    height: 70px;
+}
